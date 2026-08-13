@@ -2,7 +2,7 @@
 # ============================================================================
 # Claude Desktop RTL — one-line installer
 #
-#   curl -fsSL https://raw.githubusercontent.com/App-Builders-Gang/claude-desktop-rtl-mac/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/abd3lraouf-studios/claude-desktop-rtl-mac/main/install.sh | bash
 #
 # What it does:
 #   1. Clones (or updates) this repo to ~/.local/share/claude-desktop-rtl-mac
@@ -19,7 +19,7 @@
 # ============================================================================
 set -euo pipefail
 
-REPO_URL="https://github.com/App-Builders-Gang/claude-desktop-rtl-mac.git"
+REPO_URL="https://github.com/abd3lraouf-studios/claude-desktop-rtl-mac.git"
 INSTALL_DIR="${CLAUDE_RTL_DIR:-$HOME/.local/share/claude-desktop-rtl-mac}"
 BRANCH="${CLAUDE_RTL_BRANCH:-main}"
 

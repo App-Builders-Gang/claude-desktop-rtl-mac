@@ -13,7 +13,7 @@ separate, RTL-badged copy is created at `~/Applications/Claude-RTL.app`. Keep bo
 ## Install (one line)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/App-Builders-Gang/claude-desktop-rtl-mac/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/abd3lraouf-studios/claude-desktop-rtl-mac/main/install.sh | bash
 ```
 
 That's it. The installer clones the repo, builds `~/Applications/Claude-RTL.app`, and adds three
@@ -60,7 +60,7 @@ Not sure if you're behind? `claude-rtl-status` prints both versions; if they dif
 If you'd rather not pipe to `bash`:
 
 ```bash
-git clone https://github.com/App-Builders-Gang/claude-desktop-rtl-mac.git
+git clone https://github.com/abd3lraouf-studios/claude-desktop-rtl-mac.git
 cd claude-desktop-rtl-mac
 ./patch.sh --install      # build the patched app
 ./patch.sh --status       # check status
